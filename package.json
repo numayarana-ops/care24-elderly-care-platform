@@ -1,0 +1,20 @@
+{
+  "name": "care24-elderly-healthcare-platform",
+  "version": "1.0.0",
+  "description": "Full-stack elderly nursing and healthcare assistance platform for Care24.",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js",
+    "seed": "node server/seed.js"
+  },
+  "keywords": [
+    "elderly-care",
+    "healthcare",
+    "nursing",
+    "caregiver",
+    "booking"
+  ],
+  "author": "Unified Mentor Project",
+  "license": "MIT"
+}
